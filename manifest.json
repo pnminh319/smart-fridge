@@ -1,0 +1,22 @@
+
+{
+    "id": "./",
+    "name": "Smart Fridge - Minh & My",
+    "short_name": "Smart Fridge",
+    "description": "Quản lý thực phẩm trong tủ lạnh",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#eaf3ee",
+    "theme_color": "#176b60",
+    "lang": "vi",
+    "icons": [
+        {
+            "src": "icons/fridge.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}
